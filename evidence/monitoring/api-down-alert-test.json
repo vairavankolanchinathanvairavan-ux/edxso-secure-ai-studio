@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"ApiDown","instance":"api:8000","job":"edxso-api","severity":"critical"},"annotations":{"summary":"EDXSO API is down"},"state":"pending","activeAt":"2026-12-30T14:31:20.386063291Z","value":"0e+00"}]}}
