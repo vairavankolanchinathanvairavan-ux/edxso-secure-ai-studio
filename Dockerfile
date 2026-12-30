@@ -6,6 +6,11 @@ ENV PYTHONPATH=/app
 
 WORKDIR /app
 
+RUN apt-get update && \
+    apt-get upgrade -y --no-install-recommends && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
+
 COPY requirements-docker.txt .
 
 RUN pip install --no-cache-dir -r requirements-docker.txt

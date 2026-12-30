@@ -54,3 +54,11 @@ Record unresolved findings and untested controls honestly.
 - Warnings: 3
 - Execution time: 0.46 seconds
 - Test execution: Docker API container
+
+## Container Image Security Scan
+
+- Tool: Trivy
+- Full image scan: 53 HIGH, 0 CRITICAL.
+- Ignore-unfixed scan: 0 reported findings.
+- Interpretation: no fixable HIGH/CRITICAL findings were reported by the filtered scan. The full scan still identifies 53 HIGH findings, which remain documented for review.
+- Image: edxso-secure-ai-studio-api:latest
