@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+celery
+redis
+sqlalchemy
+psycopg[binary]
+pydantic-settings
+prometheus-client
+packaging
+httpx
+pytest

@@ -1,0 +1,26 @@
+groups:
+  - name: edxso-alerts
+    rules:
+      - alert: ApiDown
+        expr: up{job="edxso-api"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "EDXSO API is down"
+
+      - alert: HighApiErrorRate
+        expr: rate(edxso_http_requests_total{status=~"5.."}[5m]) > 0.1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High API error rate"
+
+      - alert: WorkerDown
+        expr: edxso_worker_up == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "EDXSO Celery worker is down"

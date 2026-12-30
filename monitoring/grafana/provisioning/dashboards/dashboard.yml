@@ -1,0 +1,9 @@
+apiVersion: 1
+
+providers:
+  - name: EDXSO
+    orgId: 1
+    folder: EDXSO
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards

@@ -1,0 +1,7 @@
+NAME                     IMAGE                                                                     COMMAND                  SERVICE      CREATED         STATUS                   PORTS
+edxso-api                sha256:a8b1044ccbd935cdd8edda8f03419441d2b6271c7543a6cc737942ed585f9cab   "uvicorn backend.mai…"   api          5 minutes ago   Up 5 minutes             0.0.0.0:8002->8000/tcp, [::]:8002->8000/tcp
+edxso-grafana            grafana/grafana:latest                                                    "/run.sh"                grafana      4 minutes ago   Up 4 minutes             0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+edxso-postgres-compose   postgres:17-alpine                                                        "docker-entrypoint.s…"   postgres     7 minutes ago   Up 7 minutes (healthy)   5432/tcp
+edxso-prometheus         prom/prometheus:latest                                                    "/bin/prometheus --c…"   prometheus   4 minutes ago   Up 4 minutes             0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
+edxso-redis-compose      redis:7-alpine                                                            "docker-entrypoint.s…"   redis        7 minutes ago   Up 7 minutes (healthy)   6379/tcp
+edxso-worker             sha256:fe0c24822bf790717ca828e0691c2c0219db73df28f83b86e13733cf51197ae4   "celery -A backend.w…"   worker       5 minutes ago   Up 5 minutes             8000/tcp, 9101/tcp
